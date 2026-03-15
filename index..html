@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicman | Cuentas Streaming Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+        .hero-gradient { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); }
+        .whatsapp-float {
+            position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px;
+            background-color: #25d366; color: #FFF; border-radius: 50px;
+            text-align: center; font-size: 30px; box-shadow: 2px 2px 3px #999; z-index: 100;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+    <nav class="p-6 flex justify-between items-center bg-gray-800">
+        <h1 class="text-3xl font-bold text-blue-500 tracking-wider">Vicman</h1>
+        <ul class="hidden md:flex space-x-8 text-gray-300">
+            <li><a href="#" class="hover:text-blue-400">Inicio</a></li>
+            <li><a href="#catalogo" class="hover:text-blue-400">Catálogo</a></li>
+            <li><a href="#contacto" class="hover:text-blue-400">Soporte</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-gradient py-20 px-6 text-center">
+        <h2 class="text-5xl font-extrabold mb-4">Entretenimiento sin límites</h2>
+        <p class="text-xl text-gray-400 mb-8">Las mejores plataformas de streaming al precio más bajo del mercado.</p>
+        <a href="#catalogo" class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-full font-bold transition">Ver Ofertas</a>
+    </header>
+
+    <section id="catalogo" class="py-16 px-6 max-w-6xl mx-auto">
+        <h3 class="text-3xl font-bold text-center mb-12">Nuestras Cuentas</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700 hover:border-blue-500 hover:scale-105 transition duration-300">
+                <i class="fa-solid fa-tv text-red-600 text-4xl mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Netflix Premium</h4>
+                <p class="text-gray-400 mb-4">Ultra HD, 4 pantallas simultáneas, perfiles privados.</p>
+                <p class="text-2xl font-bold text-blue-400 mb-4">$150 MXN / mes</p>
+                <a href="https://wa.me/+5219191663874?text=Hola%20Tecnovic,%20me%20interesa%20una%20cuenta%20de%20Netflix" class="block text-center bg-red-600 py-2 rounded-lg font-semibold">Comprar ahora</a>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700 hover:border-blue-500 hover:scale-105 transition duration-300">
+                <i class="fa-solid fa-film text-blue-400 text-4xl mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Disney+ / Star+</h4>
+                <p class="text-gray-400 mb-4">Todo el contenido de Marvel, Star Wars y Deportes en vivo.</p>
+                <p class="text-2xl font-bold text-blue-400 mb-4">$120 MXN / mes</p>
+                <a href="https://wa.me/+5219191663874?text=Hola%20Tecnovic,%20me%20interesa%20una%20cuenta%20de%20Disney" class="block text-center bg-blue-600 py-2 rounded-lg font-semibold">Comprar ahora</a>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700 hover:border-blue-500 transition">
+                <i class="fa-solid fa-clapperboard text-purple-500 text-4xl mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Max (HBO)</h4>
+                <p class="text-gray-400 mb-4">Cine de estreno y las mejores series originales.</p>
+                <p class="text-2xl font-bold text-blue-400 mb-4">$100 MXN / mes</p>
+                <a href="https://wa.me/+5219191663874?text=Hola%20Tecnovic,%20me%20interesa%20una%20cuenta%20de%20Max" class="block text-center bg-purple-600 py-2 rounded-lg font-semibold">Comprar ahora</a>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700 hover:border-blue-500 hover:scale-105 transition duration-300">
+                <i class="fa-solid fa-clapperboard text-purple-500 text-4xl mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Prime Video</h4>
+                <p class="text-gray-400 mb-4">
+                Estrenos de las mejores series originales y películas.
+                </p>
+                <p class="text-2xl font-bold text-blue-400 mb-4">
+                $50 MXN / mes
+                </p>
+                <a href="https://wa.me/+5219191663874?text=Hola%20Tecnovic,%20me%20interesa%20una%20cuenta%20de%20Prime%20Video"
+                target="_blank"
+                class="block text-center bg-purple-600 hover:bg-purple-700 py-2 rounded-lg font-semibold transition">
+                Comprar ahora
+                </a>
+                </div>   
+
+            <div class="bg-gray-800 p-6 rounded-2xl border border-gray-700 hover:border-blue-500 hover:scale-105 transition duration-300">
+                <i class="fa-solid fa-clapperboard text-purple-500 text-4xl mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Spotify</h4>
+                <p class="text-gray-400 mb-4">Musica Premium.</p>
+                Música Premium, perfil personal y sin anuncios.
+                </p>
+                <p class="text-2xl font-bold text-blue-400 mb-4">$80 MXN / mes</p>
+                <a href="https://wa.me/+5219191663874?text=Hola%20Tecnovic,%20me%20interesa%20una%20cuenta%20de%20Spotify" class="block text-center bg-purple-600 py-2 rounded-lg font-semibold">Comprar ahora</a>
+            </div>           
+
+            
+    </section>
+
+    <footer class="bg-gray-800 py-10 text-center border-t border-gray-700">
+        <p class="text-gray-500">&copy; 2026 Vicman. Todos los derechos reservados.</p>
+        <p class="text-sm text-gray-600 mt-2">Entrega inmediata vía WhatsApp.</p>
+    </footer>
+
+    <a href="https://wa.me/+5219191663874" class="whatsapp-float flex items-center justify-center" target="_blank">
+        <i class="fa-brands fa-whatsapp mt-1"></i>
+    </a>
+
+</body>
+</html>
